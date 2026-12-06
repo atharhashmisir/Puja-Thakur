@@ -1,0 +1,32 @@
+NPA S1 done 0
+THR-MMT S1 done 6
+LR-MMT S1 done 10
+NPA S2 done 11
+THR-MMT S2 done 16
+LR-MMT S2 done 21
+NPA S3 done 21
+THR-MMT S3 done 26
+LR-MMT S3 done 31
+CS-only S1 seed 0 done 82
+CS-only S1 seed 1 done 133
+CS-only S1 seed 2 done 186
+CS-only S1 seed 3 done 238
+CS-only S1 seed 4 done 289
+DQN-only S1 seed 0 done 351
+DQN-only S1 seed 1 done 416
+DQN-only S1 seed 2 done 480
+DQN-only S1 seed 3 done 541
+DQN-only S1 seed 4 done 604
+CSRL-CSC S1 seed 0 done 681
+CSRL-CSC S1 seed 1 done 765
+CSRL-CSC S1 seed 2 done 841
+CSRL-CSC S1 seed 3 done 919
+CSRL-CSC S1 seed 4 done 993
+CS-only S2 seed 0 done 1045
+CS-only S2 seed 1 done 1096
+CS-only S2 seed 2 done 1146
+CS-only S2 seed 3 done 1196
+CS-only S2 seed 4 done 1247
+DQN-only S2 seed 0 done 1311
+DQN-only S2 seed 1 done 1373
+DQN-only S2 seed 2 done 1437

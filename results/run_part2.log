@@ -1,0 +1,32 @@
+DQN-only S2 seed 0 done 52
+DQN-only S2 seed 1 done 103
+DQN-only S2 seed 2 done 154
+DQN-only S2 seed 3 done 207
+DQN-only S2 seed 4 done 256
+CSRL-CSC S2 seed 0 done 311
+CSRL-CSC S2 seed 1 done 370
+CSRL-CSC S2 seed 2 done 426
+CSRL-CSC S2 seed 3 done 484
+CSRL-CSC S2 seed 4 done 541
+CSRL-CSC no-carbon S2 seed 0 done 599
+CSRL-CSC no-carbon S2 seed 1 done 653
+CSRL-CSC no-carbon S2 seed 2 done 709
+CSRL-CSC no-mask S2 seed 0 done 764
+CSRL-CSC no-mask S2 seed 1 done 821
+CSRL-CSC no-mask S2 seed 2 done 875
+CSRL-CSC S3 seed 0 done 932
+CSRL-CSC S3 seed 1 done 988
+CSRL-CSC S3 seed 2 done 1044
+CSRL-CSC no-carbon S3 seed 0 done 1101
+CSRL-CSC no-carbon S3 seed 1 done 1159
+CSRL-CSC no-carbon S3 seed 2 done 1216
+CS-only S3 seed 0 done 1253
+CS-only S3 seed 1 done 1291
+CS-only S3 seed 2 done 1328
+CSRL-CSC w2=0.10 S2 seed 0 done 1386
+CSRL-CSC w2=0.10 S2 seed 1 done 1443
+CSRL-CSC w2=0.10 S2 seed 2 done 1500
+CSRL-CSC w2=0.40 S2 seed 0 done 1560
+CSRL-CSC w2=0.40 S2 seed 1 done 1615
+CSRL-CSC w2=0.40 S2 seed 2 done 1672
+ALL DONE 1672
